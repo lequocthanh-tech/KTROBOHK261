@@ -10,6 +10,16 @@ Dự án được xây dựng thuần bằng **HTML5, CSS3 (Industrial Dark SCAD
 
 ---
 
+## 🎥 Video Thuyết Trình & Demo Hệ Thống
+
+[![YouTube Demo](https://img.shields.io/badge/YouTube-Xem_Video_Thuyết_Trình-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtu.be/jOkTyA5pfTA)
+
+[![Video Thuyết Trình Hệ Thống Digital Twin](https://img.youtube.com/vi/jOkTyA5pfTA/hqdefault.jpg)](https://youtu.be/jOkTyA5pfTA)
+
+> 👆 *Nhấn vào nút hoặc hình phía trên để mở trực tiếp video thuyết trình trên YouTube: [https://youtu.be/jOkTyA5pfTA](https://youtu.be/jOkTyA5pfTA)*
+
+---
+
 ## 🌟 Các Phân Hệ & Tính Năng Kỹ Thuật Chính
 
 ### 1. Mô Hình Động Học (FK / IK) & Nội Suy Quỹ Đạo
